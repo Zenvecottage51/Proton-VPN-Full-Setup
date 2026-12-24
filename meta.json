@@ -1,0 +1,23 @@
+{
+  "repo": "proton-vpn-full-setup",
+  "product": "Proton VPN",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://unaflore.co/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "proton-vpn",
+    "vpn-client",
+    "secure-browsing",
+    "online-privacy",
+    "encrypted-tunnel",
+    "network-security",
+    "windows-utility"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Proton VPN Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
